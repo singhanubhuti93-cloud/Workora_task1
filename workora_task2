@@ -1,0 +1,23 @@
+# Customer Churn Analysis
+
+## Workora Data Analytics Internship
+### Task 2
+
+This project focuses on analyzing customer churn using Microsoft Excel.
+
+## Analysis Performed
+- Customer data analysis
+- Overall churn rate calculation
+- Monthly churn analysis
+- MRR and CLV calculation
+- Churn analysis by contract type
+- Churn analysis by tenure
+- Churn analysis by payment method
+- Data visualization using charts
+
+## Tools Used
+- Microsoft Excel
+- GitHub
+
+## Dataset
+Zephyrlink Fibre Customer Dataset
